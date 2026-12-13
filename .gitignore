@@ -1,0 +1,7 @@
+*.class
+bin/
+target/
+out/
+.vscode/
+.DS_Store
+Thumbs.db
