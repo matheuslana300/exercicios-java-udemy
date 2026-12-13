@@ -4,10 +4,10 @@ Repositório dedicado aos exercícios de lógica de programação e fundamentos 
 
 ## Estrutura do repositório
 
-* `Seção 2`: Estrutura sequencial
-* `Seção 3`: Estrutura condicional
-* `Seção 6`: Estruturas repetitivas
-* `Seção 7`: Outros tópicos básicos em Java
+* `secao-02`: Estrutura sequencial
+* `secao-03`: Estrutura condicional
+* `secao-06`: Estruturas repetitivas
+* `secao-07`: Outros tópicos básicos em Java
 
 ## Objetivo
 
