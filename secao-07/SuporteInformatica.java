@@ -72,14 +72,12 @@ public class SuporteInformatica {
             double pctcabo = calcularPercentual(cabo, totalmouses);
             double pctquebrado = calcularPercentual(quebrado, totalmouses);
 
-        System.out.println("1 - Necessita de esfera:              " +  esfera + "           (" + pctesfera + "%)");
-        System.out.println("2 - Necessita de limpeza:             " + limpeza + "           (" + pctlimpeza + "%)");
-        System.out.println("3 - Necessita de cabo ou conector:    " + cabo + "           (" + pctcabo + "%)");
-        System.out.println("4 - Quebrado ou inutilizado:          " + quebrado + "           (" + pctquebrado + "%)");
+            System.out.println("1 - Necessita de esfera:              " +  esfera + "           (" + pctesfera + "%)");
+            System.out.println("2 - Necessita de limpeza:             " + limpeza + "           (" + pctlimpeza + "%)");
+            System.out.println("3 - Necessita de cabo ou conector:    " + cabo + "           (" + pctcabo + "%)");
+            System.out.println("4 - Quebrado ou inutilizado:          " + quebrado + "           (" + pctquebrado + "%)");
         }
-
         leitura.close();
-
     }
 
     public static double calcularPercentual(int quantidade, int total){
@@ -87,6 +85,5 @@ public class SuporteInformatica {
             return 0.0;
         }
         return(quantidade * 100.0) / total;
-
     }
 }
